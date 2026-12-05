@@ -1,0 +1,14 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/yokaverse
+
+# Behavior: domain
+
+payload:
+  - "+.dobest.com"
+  - "+.langrenclub.com"
+  - "+.sanguosha.cn"
+  - "+.sanguosha.com"
+  - "+.xhlsgs.com"
+  - "+.xinwuji.com"
+  - "+.yokagames.com"
+  - "+.yokaverse.com"
+  - "+.zhuoyou.com"

@@ -1,0 +1,8 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/qingtingfm
+
+host-suffix, ad-cdn.qingting.fm, proxy
+host-suffix, ad-cdn.qtfm.cn, proxy
+host-suffix, ad.qingting.fm, proxy
+host-suffix, ad.qtfm.cn, proxy
+host-suffix, adlaunch.qingting.fm, proxy
+host-suffix, adlaunch.qtfm.cn, proxy

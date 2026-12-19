@@ -1,0 +1,7 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/category-cryptocurrency
+
+# Behavior: domain
+
+payload:
+  - "+.ffbbbdc6d3c353211fe2ba39c9f744cd.com"
+  - "+.ffe390afd658c19dcbf707e0597b846d.de"

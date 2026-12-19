@@ -1,0 +1,8 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/qingtingfm
+
+.ad-cdn.qingting.fm
+.ad-cdn.qtfm.cn
+.ad.qingting.fm
+.ad.qtfm.cn
+.adlaunch.qingting.fm
+.adlaunch.qtfm.cn

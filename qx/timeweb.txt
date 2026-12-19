@@ -1,0 +1,12 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/timeweb
+
+host-suffix, timeweb.cloud, proxy
+host-suffix, timeweb.com, proxy
+host-suffix, timeweb.org, proxy
+host-suffix, timeweb.tech, proxy
+host-suffix, timewebcloud.kz, proxy
+host-suffix, tw1.ru, proxy
+host-suffix, tw1.su, proxy
+host-suffix, twc1.net, proxy
+host-suffix, twcstorage.ru, proxy
+host-suffix, webtm.ru, proxy

@@ -1,0 +1,5 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/twitter
+
+host, ads-api.twitter.com, proxy
+host, o30969.ingest.us.sentry.io, proxy
+host-suffix, ads-twitter.com, proxy

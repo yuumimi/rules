@@ -1,0 +1,6 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/geetest
+
+.geetest.com
+.geevisit.com
+.gsensebot.com
+geetest.datasink.sensorsdata.cn

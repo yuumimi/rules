@@ -1,0 +1,11 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/xinhua
+
+host-suffix, cnfin.com, proxy
+host-suffix, mcndata.cn, proxy
+host-suffix, news.cn, proxy
+host-suffix, newscdn.cn, proxy
+host-suffix, newsimg.cn, proxy
+host-suffix, shuwen.com, proxy
+host-suffix, xinhuanet.com, proxy
+host-suffix, xinhuaxmt.com, proxy
+host-suffix, xinhuazhiyun.com, proxy

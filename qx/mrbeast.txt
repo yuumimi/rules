@@ -1,0 +1,10 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/mrbeast
+
+host-suffix, beastgames.com, proxy
+host-suffix, beastphilanthropy.org, proxy
+host-suffix, feastables.com, proxy
+host-suffix, lunchly.com, proxy
+host-suffix, mrbeast.store, proxy
+host-suffix, mrbeastburger.com, proxy
+host-suffix, mrbeastjobs.com, proxy
+host-suffix, themostdangerousgames.com, proxy

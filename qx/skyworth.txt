@@ -1,0 +1,9 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/skyworth
+
+host-suffix, coocaa.com, proxy
+host-suffix, coocaatv.com, proxy
+host-suffix, skyworth.com, proxy
+host-suffix, skyworthbox.com, proxy
+host-suffix, skyworthdigital.com, proxy
+host-suffix, skyworthiot.com, proxy
+host-suffix, xiaopaitech.com, proxy

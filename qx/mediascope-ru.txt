@@ -1,0 +1,4 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/mediascope-ru
+
+host-suffix, mediascope.net, proxy
+host-suffix, tns-counter.ru, proxy

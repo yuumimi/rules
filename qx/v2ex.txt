@@ -1,0 +1,5 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/v2ex
+
+host-suffix, v2ex.co, proxy
+host-suffix, v2ex.com, proxy
+host-suffix, v2ex.pro, proxy

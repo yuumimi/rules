@@ -1,0 +1,30 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/category-finance
+
+host-suffix, anfutong.cn, proxy
+host-suffix, anfutong.com.cn, proxy
+host-suffix, beibao.cn, proxy
+host-suffix, beibao.com.cn, proxy
+host-suffix, financialsoccer.com.cn, proxy
+host-suffix, ifastps.com.cn, proxy
+host-suffix, mastercard.cn, proxy
+host-suffix, mastercard.com.cn, proxy
+host-suffix, paypal.com.cn, proxy
+host-suffix, paypal.net.cn, proxy
+host-suffix, paypal.org.cn, proxy
+host-suffix, paypalcommunity.cn, proxy
+host-suffix, paypalhere.cn, proxy
+host-suffix, paypalhere.com.cn, proxy
+host-suffix, practicalmoneyskills.cn, proxy
+host-suffix, practicalmoneyskills.com.cn, proxy
+host-suffix, priceless.com.cn, proxy
+host-suffix, pricelessbeijing.cn, proxy
+host-suffix, pricelessbeijing.com.cn, proxy
+host-suffix, travelex.com.cn, proxy
+host-suffix, visa.cn, proxy
+host-suffix, visa.com.cn, proxy
+host-suffix, visainfinite.cn, proxy
+host-suffix, visapay.cn, proxy
+host-suffix, visaplatinum.cn, proxy
+host-suffix, visaplatinum.com.cn, proxy
+host-suffix, xn--bnq297cix3a.cn, proxy
+host-suffix, xoom.net.cn, proxy

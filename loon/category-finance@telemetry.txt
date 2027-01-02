@@ -1,0 +1,4 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/category-finance
+
+DOMAIN-SUFFIX,clickstream.sberbank.ru
+DOMAIN-SUFFIX,paypalbeacon.com

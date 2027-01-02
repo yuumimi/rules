@@ -1,0 +1,6 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/regru
+
+.reg.cloud
+.reg.com
+.reg.ru
+.regprivate.ru

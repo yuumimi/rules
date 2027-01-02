@@ -1,0 +1,16 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/kingdee
+
+host-suffix, apusic.com, proxy
+host-suffix, bigdataxy.com, proxy
+host-suffix, cargeer.com, proxy
+host-suffix, guanyiyun.com, proxy
+host-suffix, jdy.com, proxy
+host-suffix, kdfpy.com, proxy
+host-suffix, kdzwy.com, proxy
+host-suffix, kingdee.com, proxy
+host-suffix, kingdeect.com, proxy
+host-suffix, kingdeepay.com, proxy
+host-suffix, wojiacloud.com, proxy
+host-suffix, yundeeiot.com, proxy
+host-suffix, yunzhijia.com, proxy
+host-suffix, zhihuiji.cn, proxy

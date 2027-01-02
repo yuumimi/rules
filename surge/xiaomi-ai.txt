@@ -1,0 +1,7 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/xiaomi-ai
+
+.miaibox.com
+.mimo.mi.com
+.mimo.xiaomi.com
+.xiaoaiassist.com
+.xiaomimimo.com

@@ -1,0 +1,9 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/nfnews
+
+host-suffix, infzm.com, proxy
+host-suffix, nfncb.cn, proxy
+host-suffix, nfnews.com, proxy
+host-suffix, nfpeople.com, proxy
+host-suffix, nfzmy.com, proxy
+host-suffix, oeeee.com, proxy
+host-suffix, southcn.com, proxy

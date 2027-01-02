@@ -1,0 +1,13 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/mrbeast
+
+# Behavior: domain
+
+payload:
+  - "+.beastgames.com"
+  - "+.beastphilanthropy.org"
+  - "+.feastables.com"
+  - "+.lunchly.com"
+  - "+.mrbeast.store"
+  - "+.mrbeastburger.com"
+  - "+.mrbeastjobs.com"
+  - "+.themostdangerousgames.com"

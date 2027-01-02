@@ -1,0 +1,5 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/category-captcha
+
+host-suffix, challenges.cloudflare-cn.com, proxy
+host-suffix, recaptcha-cn.net, proxy
+host-suffix, recaptcha.net, proxy

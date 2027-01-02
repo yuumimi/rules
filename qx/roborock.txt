@@ -1,0 +1,13 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/roborock
+
+host-suffix, roborock.cn, proxy
+host-suffix, roborock.com, proxy
+host-suffix, roborock.com.ru, proxy
+host-suffix, roborock.com.tw, proxy
+host-suffix, roborock.com.ua, proxy
+host-suffix, roborock.jp, proxy
+host-suffix, roborock.sg, proxy
+host-suffix, roborock.tw, proxy
+host-suffix, rockrobo.cn, proxy
+host-suffix, rockrobo.com, proxy
+host-suffix, rockrobo.net, proxy

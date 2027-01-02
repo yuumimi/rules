@@ -1,0 +1,8 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/v2ex
+
+# Behavior: domain
+
+payload:
+  - "+.v2ex.co"
+  - "+.v2ex.com"
+  - "+.v2ex.pro"

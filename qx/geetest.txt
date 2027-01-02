@@ -1,0 +1,6 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/geetest
+
+host, geetest.datasink.sensorsdata.cn, proxy
+host-suffix, geetest.com, proxy
+host-suffix, geevisit.com, proxy
+host-suffix, gsensebot.com, proxy

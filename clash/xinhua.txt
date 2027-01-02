@@ -1,0 +1,14 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/xinhua
+
+# Behavior: domain
+
+payload:
+  - "+.cnfin.com"
+  - "+.mcndata.cn"
+  - "+.news.cn"
+  - "+.newscdn.cn"
+  - "+.newsimg.cn"
+  - "+.shuwen.com"
+  - "+.xinhuanet.com"
+  - "+.xinhuaxmt.com"
+  - "+.xinhuazhiyun.com"

@@ -1,0 +1,4 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/roborock
+
+host-suffix, roborock.cn, proxy
+host-suffix, rockrobo.cn, proxy

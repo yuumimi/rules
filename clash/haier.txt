@@ -1,0 +1,12 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/haier
+
+# Behavior: domain
+
+payload:
+  - "+.casarte.com"
+  - "+.ehaier.com"
+  - "+.haier.com"
+  - "+.haier.net"
+  - "+.haiercash.com"
+  - "+.haiersmarthomes.com"
+  - "+.leader.com.cn"

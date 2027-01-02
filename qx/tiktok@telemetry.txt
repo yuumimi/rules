@@ -1,0 +1,4 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/tiktok
+
+host-suffix, analytics-sg.tiktok.com, proxy
+host-suffix, analytics.tiktok.com, proxy

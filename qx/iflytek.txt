@@ -1,0 +1,25 @@
+# Generated from https://github.com/v2fly/domain-list-community/tree/master/data/iflytek
+
+host-suffix, aidaxue.com, proxy
+host-suffix, aifuwus.com, proxy
+host-suffix, changyan.com, proxy
+host-suffix, ets100.com, proxy
+host-suffix, iflydocs.com, proxy
+host-suffix, iflyhealth.com, proxy
+host-suffix, iflyink.com, proxy
+host-suffix, iflynote.com, proxy
+host-suffix, iflypix.com, proxy
+host-suffix, iflyrec.com, proxy
+host-suffix, iflyresearch.com, proxy
+host-suffix, iflysec.com, proxy
+host-suffix, iflytek.com, proxy
+host-suffix, openstorage.cn, proxy
+host-suffix, voicecloud.cn, proxy
+host-suffix, xf-yun.com, proxy
+host-suffix, xfinfr.com, proxy
+host-suffix, xfyousheng.com, proxy
+host-suffix, xfyun.cn, proxy
+host-suffix, xunfei.cn, proxy
+host-suffix, xunfeihealthcare.com, proxy
+host-suffix, xunfeixxj.com, proxy
+host-suffix, zhixue.com, proxy
